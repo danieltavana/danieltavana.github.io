@@ -10,6 +10,16 @@
 # ---------------------------------------------------------------------------
 # Published articles
 # ---------------------------------------------------------------------------
+- title: "From Protest to Parliament: Lebanon's October Revolution and the Rise of Movement Parties"
+  authors: "with Christiana Parreira and Lindsay Walsh"
+  venue: "Journal of Politics"
+  status: "Conditionally accepted"
+  type: "Published Article"
+  topics: ["Elections & Opposition", "Civil Society & Protest"]
+  languages: ["English"]
+  links:
+    - {label: "Working paper", url: "https://osf.io/preprints/socarxiv/tczvn_v1"}
+
 - title: "The Social Legacies of Repression: Family, Friends, and Political Participation"
   authors: "with Alexandra Domike Blackman, Nicholas J. Lotito, and Elizabeth R. Nugent"
   venue: "Journal of Conflict Resolution"
@@ -104,16 +114,6 @@
   topics: ["Authoritarian Politics", "Identity, Ideology & Repression", "Public Opinion & Political Behavior"]
   languages: ["English"]
   links: []
-
-- title: "From Protest to Parliament: Lebanon's October Revolution and the Rise of Movement Parties"
-  authors: "with Christiana Parreira and Lindsay Walsh"
-  venue: null
-  status: "Revise & resubmit"
-  type: "Working Paper"
-  topics: ["Elections & Opposition", "Civil Society & Protest"]
-  languages: ["English"]
-  links:
-    - {label: "Working paper", url: "https://osf.io/preprints/socarxiv/tczvn_v1"}
 
 # ---------------------------------------------------------------------------
 # Work in progress

@@ -96,7 +96,7 @@ nav: false
 <p>The Lebanon Governance and Elections Survey is a nationally representative survey of Lebanese adults examining local government, political attitudes, and participation in elections. Conducted through face-to-face, tablet-assisted interviews using a multi-stage probability sample, the survey completed 2,192 interviews with respondents aged 22 and older across Lebanon's districts, with additional interviews in Saida and Tripoli. Fieldwork was interrupted by the nationwide protests and road closures of Lebanon's October 2019 uprising, and a post-demonstration version of the questionnaire added several items, allowing the survey to capture public opinion immediately before and after the uprising.</p>
 <p>Publications:</p>
 <ol>
-  <li>Daniel L. Tavana, Christiana Parreira, and Lindsay Walsh. "From Protest to Parliament: Lebanon's October Revolution and the Rise of Movement Parties." <em>Revise & resubmit.</em></li>
+  <li>Daniel L. Tavana, Christiana Parreira, and Lindsay Walsh. "From Protest to Parliament: Lebanon's October Revolution and the Rise of Movement Parties." <em>Journal of Politics</em>. <em>Conditionally accepted.</em></li>
 </ol>
 </details>
 

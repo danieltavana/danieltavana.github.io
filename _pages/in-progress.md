@@ -37,14 +37,6 @@ nav: false
 </details>
 
 <details>
-<summary>Daniel L. Tavana, Christiana Parreira, and Lindsay Walsh. "From Protest to Parliament: Lebanon's October Revolution and the Rise of Movement Parties." <em>Revise & resubmit.</em></summary>
-<p>Recent waves of protest have given rise to movement parties, or parties with strong ties to social movements that combine anti-system activism with opposition to governing parties and elites. We study the effects of Lebanon's 2019 October Revolution, a series of nationwide protests that took place over several months and targeted an extractive elite that has governed for two decades. Difference-in-differences estimates show that localities where protests took place were more likely to support movement parties in the election that followed the uprising. We attribute this effect to the exclusionary nature of the electoral system and show that support for movement parties was greatest in areas neglected by existing parties. Our findings contribute new insight into the relationship between protest movements and electoral behavior. Movement parties persistently struggle to channel anti-government, revolutionary opposition into support for electoral alternatives — but not where they are able to exploit the weaknesses of existing parties.</p>
-<ul class="course-meta">
-  <li><a href="https://osf.io/preprints/socarxiv/tczvn_v1" target="_blank" rel="noopener">Working paper</a></li>
-</ul>
-</details>
-
-<details>
 <summary>Daniel L. Tavana, Kevan Harris, Amir Farmanesh, and Chi Shun (Gary) Fong. "Who Overreports? Regime Support and Preference Falsification in Iran." <em>Under review.</em></summary>
 <p>In authoritarian contexts, individuals often express greater support for the regime in public than in private. This gap—overreporting—is typically treated as a measurement problem rather than a political behavior to be explained. We argue that overreporting deserves greater attention in survey-based studies of regime support and is itself shaped by which social referents are salient to respondents. We develop and test an original framework identifying three sources of overreporting: expressive identification, behavioral conformity, and civic resources. Drawing on a pre-registered, nationally representative telephone survey of Iranians (N=1,999) with a double list experiment, we estimate regime support at 47 percent—roughly ten points below the 57 percent recorded by direct questioning. We find that expressive identification matters most: national pride and religiosity both predict overreporting. Preference falsification in Iran is shaped less by coercion than by the identity-based attachments the regime encourages—with implications for how scholars understand regime support in closed societies.</p>
 <ul class="course-meta">
